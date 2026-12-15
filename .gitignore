@@ -1,0 +1,34 @@
+# ===== 系统与编辑器文件 =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# 编辑器缓存
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.code-workspace
+.idea/
+*.iml
+*.swp
+*.swo
+
+# 文本编辑器临时文件
+*~
+*.bak
+*.tmp
+
+# Live Server / 本地工具生成的临时文件
+.vscode-server/
+
+# 日志
+*.log
+logs/
+
+# 本地占位再生成的临时音频（仅脚本中间产物）
+assets/music/**/*.wav
+
+# 可选：如果你生成过本地缩略图等
+preview/
+*.html.tmp

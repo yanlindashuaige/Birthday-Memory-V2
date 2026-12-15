@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4ecdf">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="一份藏在纸张、照片和五颗星星里的生日回忆手账。">
+  <meta property="og:title" content="Birthday Memory · 把今天写成我们的一页">
+  <meta property="og:description" content="一份藏在纸张、照片和五颗星星里的生日回忆手账。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/photos/photo-01.jpg">
+  <title>Birthday Memory · 把今天写成我们的一页</title>
+  <link rel="icon" href="assets/decorations/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#chapter-1">跳到正文</a>
+
+  <div class="paper-noise" aria-hidden="true"></div>
+  <div class="page-progress" aria-hidden="true"><span id="pageProgressBar"></span></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="#chapter-1" aria-label="Birthday Memory，回到开场">
+        <span class="site-brand__mark" aria-hidden="true">BM</span>
+        <span class="site-brand__text">Birthday Memory<small>VOL. 02 · 手账</small></span>
+      </a>
+
+      <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" aria-label="播放背景音乐">
+        <span class="music-toggle__icon" aria-hidden="true">
+          <svg class="music-toggle__note" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18V5l10-2v13"></path>
+            <circle cx="6.5" cy="18" r="2.5"></circle>
+            <circle cx="16.5" cy="16" r="2.5"></circle>
+          </svg>
+          <span class="music-toggle__eq"><i></i><i></i><i></i><i></i></span>
+        </span>
+        <span class="music-toggle__label">音乐</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         第一章：一份神秘礼物
+         ============================================================ -->
+    <section class="chapter chapter--hero" id="chapter-1" aria-labelledby="heroTitle">
+      <div class="hero__wash" aria-hidden="true"></div>
+      <div class="hero__constellation" aria-hidden="true">
+        <svg viewBox="0 0 220 150" fill="none">
+          <path d="M18 118c34-13 47-55 84-56 28-1 43 26 68 17 14-5 18-18 27-33" stroke="currentColor" stroke-width="1" stroke-dasharray="3 7"></path>
+          <circle cx="18" cy="118" r="2.5" fill="currentColor"></circle>
+          <circle cx="102" cy="62" r="2" fill="currentColor"></circle>
+          <circle cx="170" cy="79" r="2.5" fill="currentColor"></circle>
+          <circle cx="197" cy="46" r="1.5" fill="currentColor"></circle>
+        </svg>
+        <span class="doodle-star doodle-star--1">✦</span>
+        <span class="doodle-star doodle-star--2">✧</span>
+        <span class="doodle-star doodle-star--3">✦</span>
+      </div>
+
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow eyebrow--hero"><span aria-hidden="true"></span> A LITTLE BIRTHDAY GIFT <span aria-hidden="true"></span></p>
+          <h1 class="hero__title" id="heroTitle">把今天，<br><em>写成我们的一页。</em></h1>
+          <p class="hero__lead">有一份小小的礼物，藏在纸张、照片和几颗不太听话的星星里。它不贵重，但花了一点时间，也放了很多“记得”。请慢慢拆，不着急。</p>
+
+          <div class="hero__meta" aria-label="礼物信息">
+            <span><small>TO</small>最重要的你</span>
+            <span><small>FROM</small>那个记得的人</span>
+            <span><small>DATE</small>你的生日 · 20XX</span>
+          </div>
+
+          <div class="hero__actions">
+            <button class="btn btn--primary" id="heroRevealBtn" type="button" aria-controls="giftEnvelope">
+              <span>拆开这份礼物</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+            </button>
+            <span class="hero__action-note">或者，先点一点信封</span>
+          </div>
+        </div>
+
+        <div class="hero__gift">
+          <div class="postmark postmark--hero" aria-hidden="true">
+            <span>HAPPY DAY</span>
+            <span>20 · XX · XX</span>
+          </div>
+
+          <div class="envelope-stage">
+            <button class="envelope" id="giftEnvelope" type="button" aria-expanded="false" aria-label="拆开这份生日礼物">
+              <span class="envelope__back"></span>
+              <span class="envelope__letter" aria-hidden="true">
+                <span class="envelope__letter-kicker">A LITTLE GIFT</span>
+                <span class="envelope__letter-title">有些日子<br>值得被认真收藏</span>
+                <span class="envelope__letter-line"></span>
+                <span class="envelope__letter-small">TO：最重要的你</span>
+              </span>
+              <span class="envelope__front"></span>
+              <span class="envelope__flap"></span>
+              <span class="envelope__seal"><span>B</span></span>
+            </button>
+            <p class="envelope-caption">封口处有一点点歪，是手写的证据。</p>
+          </div>
+
+          <p class="hero__tiny">里面没有很厉害的东西，只有一些被认真记住的普通日子。</p>
+        </div>
+      </div>
+
+      <button class="star-spot star-spot--hero" type="button" data-star="hero" aria-label="收集第一颗星星" aria-pressed="false" data-hint="开场装饰里的微光">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.64 5.98 6.52.66-4.9 4.36 1.4 6.4L12 16.72 6.34 20l1.4-6.4-4.9-4.36 6.52-.66L12 2.6Z"></path></svg>
+      </button>
+
+      <a class="scroll-cue" href="#chapter-2">
+        <span class="scroll-cue__line" aria-hidden="true"></span>
+        <span>沿着回忆往下走</span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         第二章：关于我们的碎片
+         ============================================================ -->
+    <section class="chapter chapter--photos" id="chapter-2" aria-labelledby="photosTitle">
+      <div class="chapter__inner">
+        <header class="section-heading reveal">
+          <span class="section-heading__index" aria-hidden="true">02</span>
+          <div class="section-heading__body">
+            <p class="kicker">FRAGMENTS OF US</p>
+            <h2 id="photosTitle">关于我们的碎片</h2>
+            <p class="section-heading__lead">有些画面当时只道是寻常，后来翻出来，才发现每一张都在替我们保存一小块时间。</p>
+          </div>
+          <div class="section-heading__stamp" aria-hidden="true">
+            <span>PHOTO</span><strong>20</strong><span>PIECES</span>
+          </div>
+        </header>
+
+        <div class="photo-wall-note reveal">
+          <span class="photo-wall-note__pin" aria-hidden="true"></span>
+          <p>点开照片可以看大图和专属留言。这里是 20 个照片位置，之后只要把真实的瞬间换进来。</p>
+          <span class="placeholder-chip">示例内容</span>
+        </div>
+
+        <div class="featured-photos" id="featuredPhotos" aria-label="精选照片"></div>
+        <div class="photo-wall" id="photoWall" aria-label="我们的照片墙"></div>
+
+        <p class="wall-footnote reveal">
+          <span aria-hidden="true">✦</span>
+          照片墙里也藏着一点小小的光，不急着找到。
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         第三章：时间留下的痕迹
+         ============================================================ -->
+    <section class="chapter chapter--timeline" id="chapter-3" aria-labelledby="timelineTitle">
+      <div class="chapter__inner">
+        <header class="section-heading section-heading--center reveal">
+          <span class="section-heading__index" aria-hidden="true">03</span>
+          <div class="section-heading__body">
+            <p class="kicker">A LINE MADE OF DAYS</p>
+            <h2 id="timelineTitle">时间留下的痕迹</h2>
+            <p class="section-heading__lead">时间没有声音，但它把很多小事留了下来。认识、出发、大笑、发呆，还有那些普通得刚刚好的日常。</p>
+          </div>
+        </header>
+
+        <div class="timeline" id="timelineList" aria-label="回忆时间轴"></div>
+
+        <p class="section-footnote reveal">日期、标题与回忆均为占位内容，等待被真实的我们替换。</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         第四章：藏在细节里的惊喜
+         ============================================================ -->
+    <section class="chapter chapter--surprises" id="chapter-4" aria-labelledby="surprisesTitle">
+      <div class="chapter__inner">
+        <header class="section-heading reveal">
+          <span class="section-heading__index" aria-hidden="true">04</span>
+          <div class="section-heading__body">
+            <p class="kicker">LITTLE THINGS, BIG JOY</p>
+            <h2 id="surprisesTitle">藏在细节里的惊喜</h2>
+            <p class="section-heading__lead">这一章适合慢慢翻。抽一张回忆、考一次默契、盖几个章，顺便把散落在各处的星星收进口袋。</p>
+          </div>
+        </header>
+
+        <div class="surprise-grid">
+          <article class="paper-card draw-card reveal" id="drawCard" aria-labelledby="drawTitle">
+            <span class="tape tape--draw" aria-hidden="true"></span>
+            <header class="card-heading">
+              <p class="kicker">LUCKY DRAW</p>
+              <h3 id="drawTitle">随机回忆抽签</h3>
+              <p>把今天的手气，交给这一叠小纸条。</p>
+            </header>
+
+            <div class="draw-stack" aria-hidden="true">
+              <span class="draw-stack__sheet draw-stack__sheet--back"></span>
+              <span class="draw-stack__sheet draw-stack__sheet--middle"></span>
+              <span class="draw-stack__sheet draw-stack__sheet--front">
+                <span class="draw-stack__star">✦</span>
+                <span class="draw-stack__lines"></span>
+              </span>
+            </div>
+
+            <div class="draw-result" id="drawResult" aria-live="polite">
+              <span class="draw-result__tag" id="drawTag">未拆封</span>
+              <blockquote class="draw-result__text" id="drawText">这一叠里，装着一些很普通、却舍不得忘的小事。抽一张看看。</blockquote>
+              <p class="draw-result__date" id="drawDate">今日宜：想起一件开心的小事</p>
+            </div>
+
+            <button class="btn btn--secondary" id="drawButton" type="button">
+              <span>抽一张今天的回忆</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h16M7 12h10M10 17h4"></path></svg>
+            </button>
+            <p class="draw-count" id="drawCount">今天还没开始抽签</p>
+
+            <button class="star-spot star-spot--draw" type="button" data-star="draw" aria-label="收集第三颗星星" aria-pressed="false" data-hint="抽签纸条堆里的星星">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.64 5.98 6.52.66-4.9 4.36 1.4 6.4L12 16.72 6.34 20l1.4-6.4-4.9-4.36 6.52-.66L12 2.6Z"></path></svg>
+            </button>
+          </article>
+
+          <aside class="star-book reveal" id="starBook" aria-labelledby="starBookTitle">
+            <div class="star-book__top">
+              <p class="kicker">STAR COLLECTION</p>
+              <div class="star-book__title-row">
+                <h3 id="starBookTitle">星星收集册</h3>
+                <p class="star-book__count" aria-label="已收集星星数量"><strong id="starCount">0</strong><span>/ 5</span></p>
+              </div>
+              <p class="star-book__intro">五颗星星散落在这一页手账的不同角落。找齐以后，最后一页会亮起来。</p>
+            </div>
+
+            <div class="star-book__bar" aria-hidden="true"><span id="starProgressBar"></span></div>
+
+            <div class="star-book__slots" id="starSlots" aria-hidden="true">
+              <span class="star-slot" data-slot="hero"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.64 5.98 6.52.66-4.9 4.36 1.4 6.4L12 16.72 6.34 20l1.4-6.4-4.9-4.36 6.52-.66L12 2.6Z"></path></svg></span>
+              <span class="star-slot" data-slot="photos"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.64 5.98 6.52.66-4.9 4.36 1.4 6.4L12 16.72 6.34 20l1.4-6.4-4.9-4.36 6.52-.66L12 2.6Z"></path></svg></span>
+              <span class="star-slot" data-slot="draw"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.64 5.98 6.52.66-4.9 4.36 1.4 6.4L12 16.72 6.34 20l1.4-6.4-4.9-4.36 6.52-.66L12 2.6Z"></path></svg></span>
+              <span class="star-slot" data-slot="quiz"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.64 5.98 6.52.66-4.9 4.36 1.4 6.4L12 16.72 6.34 20l1.4-6.4-4.9-4.36 6.52-.66L12 2.6Z"></path></svg></span>
+              <span class="star-slot" data-slot="promises"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.64 5.98 6.52.66-4.9 4.36 1.4 6.4L12 16.72 6.34 20l1.4-6.4-4.9-4.36 6.52-.66L12 2.6Z"></path></svg></span>
+            </div>
+
+            <p class="star-book__hint" id="starHint" aria-live="polite">第 1 颗：开场里，除了礼物，还有一点会眨眼的光。</p>
+
+            <details class="star-book__clues">
+              <summary>偷偷看一眼全部线索</summary>
+              <ul id="starHintsList"></ul>
+            </details>
+
+            <a class="star-book__unlock" id="starUnlockLink" href="#hiddenEnding" hidden>五颗星已集齐 · 去打开隐藏页 <span aria-hidden="true">→</span></a>
+          </aside>
+        </div>
+
+        <section class="ticket-zone reveal" aria-labelledby="ticketTitle">
+          <div class="ticket-zone__copy">
+            <p class="kicker">ADMIT ONE · KEEP FOREVER</p>
+            <h3 id="ticketTitle">一张不过期的纪念票根</h3>
+            <p>它不占星星的名额。只是提醒你：有些东西，不用续费，也不会过期。</p>
+          </div>
+
+          <button class="ticket" id="memoryTicket" type="button" aria-expanded="false" aria-controls="ticketReveal">
+            <span class="ticket__side">
+              <span class="ticket__vertical">BIRTHDAY MEMORY</span>
+              <span class="ticket__no">NO. 0001</span>
+            </span>
+            <span class="ticket__main">
+              <span class="ticket__topline"><span>ADMIT TWO</span><span>ONE DAY</span></span>
+              <span class="ticket__title">友 情 入 场 券</span>
+              <span class="ticket__row"><span>座位：身边</span><span>日期：今天及以后</span></span>
+              <span class="ticket__barcode" aria-hidden="true"></span>
+              <span class="ticket__tear">点击检票 <span aria-hidden="true">✂</span></span>
+            </span>
+          </button>
+
+          <div class="ticket-reveal" id="ticketReveal" hidden>
+            <span class="ticket-reveal__stamp" aria-hidden="true">永久有效</span>
+            <p class="kicker">THE FINE PRINT</p>
+            <h4>友情永久有效</h4>
+            <p>不限次数，不设终点，不需要续费。吵架可以，但记得回来；很久不见也可以，见面还是熟。</p>
+            <p class="ticket-reveal__small">此票根不参与五颗星星的收集，但它会一直有效。</p>
+          </div>
+        </section>
+
+        <section class="quiz-zone reveal" aria-labelledby="quizTitle">
+          <header class="subheading">
+            <div>
+              <p class="kicker">HOW WELL DO WE REMEMBER?</p>
+              <h3 id="quizTitle">默契小测试</h3>
+              <p>三道关于“我们”的趣味题。答错不扣分，只扣一点点面子。</p>
+            </div>
+            <span class="subheading__doodle" aria-hidden="true">✎</span>
+          </header>
+
+          <div class="quiz-card" id="quizCard">
+            <div class="quiz-stage" id="quizStage" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <section class="promise-zone reveal" id="promises" aria-labelledby="promiseTitle">
+          <header class="promise-heading">
+            <div>
+              <p class="kicker">THINGS WE WILL DO</p>
+              <h3 id="promiseTitle">未来约定清单</h3>
+              <p>先盖个章，不一定要立刻做到。约定存在的意义，是让未来多一点可以期待的事。</p>
+            </div>
+            <div class="promise-heading__stars">
+              <span aria-hidden="true">✧</span>
+              <span aria-hidden="true">✦</span>
+              <span aria-hidden="true">✧</span>
+              <button class="star-spot star-spot--promise" type="button" data-star="promises" aria-label="收集第五颗星星" aria-pressed="false" data-hint="未来约定区的星星">
+                <svg viewBox="0 0 24 24"><path d="M12 2.6l2.64 5.98 6.52.66-4.9 4.36 1.4 6.4L12 16.72 6.34 20l1.4-6.4-4.9-4.36 6.52-.66L12 2.6Z"></path></svg>
+              </button>
+            </div>
+          </header>
+
+          <div class="promise-progress">
+            <span id="promiseCount">0 / 4 已盖章</span>
+            <span class="promise-progress__bar" aria-hidden="true"><i id="promiseProgress"></i></span>
+          </div>
+
+          <div class="promise-grid" id="promiseGrid"></div>
+
+          <p class="promise-note" id="promiseCompleteNote" hidden>全部盖章完成。剩下的，就交给未来慢慢兑现。</p>
+        </section>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         第五章：有些话想亲口告诉你
+         ============================================================ -->
+    <section class="chapter chapter--letter" id="chapter-5" aria-labelledby="letterTitle">
+      <div class="chapter__inner">
+        <header class="section-heading section-heading--center reveal">
+          <span class="section-heading__index" aria-hidden="true">05</span>
+          <div class="section-heading__body">
+            <p class="kicker">WORDS FOR YOU</p>
+            <h2 id="letterTitle">有些话想亲口告诉你</h2>
+            <p class="section-heading__lead">如果有些话当面说会不好意思，那就先写下来。字有点慢，但每一句都算数。</p>
+          </div>
+        </header>
+
+        <div class="letter-stage reveal" id="letterStage">
+          <button class="letter-envelope" id="letterEnvelopeBtn" type="button" aria-expanded="false" aria-controls="letterPaper" aria-label="拆开生日信">
+            <span class="letter-envelope__back"></span>
+            <span class="letter-envelope__flap"></span>
+            <span class="letter-envelope__front"></span>
+            <span class="letter-envelope__seal" aria-hidden="true">
+              <span class="letter-envelope__seal-inner">FOR<br>YOU</span>
+            </span>
+            <span class="letter-envelope__address" aria-hidden="true">
+              <span>TO: 我最重要的朋友</span>
+              <span>FROM: 那个想陪你很久的人</span>
+            </span>
+            <span class="letter-envelope__hint">点击拆开这封信</span>
+          </button>
+
+          <article class="letter-paper" id="letterPaper" aria-hidden="true">
+            <span class="tape tape--letter tape--letter-left" aria-hidden="true"></span>
+            <span class="tape tape--letter tape--letter-right" aria-hidden="true"></span>
+
+            <header class="letter-paper__head">
+              <span class="kicker">A LETTER, JUST FOR YOU</span>
+              <span class="letter-paper__status" id="letterStatus">正在拆信…</span>
+            </header>
+
+            <div class="letter-body" id="letterBody"></div>
+            <p class="letter-signature" id="letterSignature"></p>
+
+            <div class="letter-toolbar">
+              <button class="text-btn" id="letterSkip" type="button">直接展开全文</button>
+              <button class="text-btn" id="letterReplay" type="button" hidden>重播打字效果</button>
+              <button class="text-btn" id="letterClose" type="button">把信纸折回去</button>
+            </div>
+
+            <p class="letter-paper__foot" aria-hidden="true">— 这封信没有保质期 —</p>
+          </article>
+        </div>
+
+        <p class="section-footnote reveal">信件正文集中在 <code>script.js</code> 的 <code>birthdayLetter</code>，替换成你真正想说的话即可。</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         第六章：今天，祝你生日快乐
+         ============================================================ -->
+    <section class="chapter chapter--finale" id="chapter-6" aria-labelledby="finaleTitle">
+      <div class="finale__stars" aria-hidden="true">
+        <span>✦</span><span>·</span><span>✧</span><span>·</span><span>✦</span>
+      </div>
+
+      <div class="finale__inner">
+        <p class="eyebrow eyebrow--finale"><span aria-hidden="true"></span> THE LAST PAGE, BUT NOT THE END <span aria-hidden="true"></span></p>
+        <h2 class="finale__title" id="finaleTitle">今天，<br><em>祝你生日快乐。</em></h2>
+        <p class="finale__lead">愿你新的一岁，睡得好、吃得好、笑点依然很低，喜欢的事情都有回音。也愿我们继续把普通日子，过成值得翻看的照片。</p>
+
+        <div class="finale__showcase">
+          <figure class="final-photo reveal">
+            <span class="tape tape--final" aria-hidden="true"></span>
+            <span class="final-photo__media">
+              <img id="finalPhotoImage" src="assets/photos/photo-20.jpg" alt="生日特别照片占位" loading="lazy" decoding="async" width="900" height="1200">
+              <span class="photo-fallback" id="finalPhotoFallback" aria-hidden="true"><span>照片还在路上</span><small>PHOTO 20</small></span>
+            </span>
+            <figcaption>
+              <span class="final-photo__date">20XX.XX.XX · 特别的一天</span>
+              <span class="final-photo__caption">这里放一张最想送给你的照片。<br><span class="placeholder-chip">示例文案</span></span>
+            </figcaption>
+          </figure>
+
+          <div class="gift-zone">
+            <button class="gift" id="giftBox" type="button" aria-expanded="false" aria-controls="finalBlessing" aria-label="点击打开生日礼物">
+              <span class="gift__glow" aria-hidden="true"></span>
+              <span class="gift__lid">
+                <span class="gift__bow gift__bow--left" aria-hidden="true"></span>
+                <span class="gift__bow gift__bow--right" aria-hidden="true"></span>
+                <span class="gift__knot" aria-hidden="true"></span>
+              </span>
+              <span class="gift__body">
+                <span class="gift__ribbon" aria-hidden="true"></span>
+                <span class="gift__tag" aria-hidden="true">FOR YOU</span>
+              </span>
+              <span class="gift__spark gift__spark--1" aria-hidden="true">✦</span>
+              <span class="gift__spark gift__spark--2" aria-hidden="true">✧</span>
+              <span class="gift__spark gift__spark--3" aria-hidden="true">✦</span>
+            </button>
+            <p class="gift-zone__hint">点一下，拆开今天的最后一份礼物</p>
+          </div>
+        </div>
+
+        <div class="final-blessing" id="finalBlessing" hidden>
+          <span class="final-blessing__stamp" aria-hidden="true">HAPPY<br>BIRTHDAY</span>
+          <p class="kicker">AND ONE MORE THING</p>
+          <h3>生日快乐，我最重要的朋友。</h3>
+          <p>愿这一年，快乐不用等，好事会发生。要是偶尔不开心，也可以随时来找我——毕竟，入场券永久有效。</p>
+          <button class="btn btn--ghost" id="shareButton" type="button">
+            <span>分享这份礼物</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="M8.6 10.7l6.8-4.1M8.6 13.3l6.8 4.1"></path></svg>
+          </button>
+        </div>
+
+        <section class="hidden-ending" id="hiddenEnding" aria-labelledby="hiddenEndingTitle">
+          <div class="hidden-ending__locked" id="hiddenEndingLocked">
+            <span class="hidden-ending__lock" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><rect x="5" y="10" width="14" height="10" rx="2"></rect><path d="M8 10V7a4 4 0 018 0v3"></path><circle cx="12" cy="15" r="1.3"></circle></svg>
+            </span>
+            <p class="kicker">THE HIDDEN PAGE</p>
+            <h3 id="hiddenEndingTitle">还有一页，被五颗星星压着</h3>
+            <p>集齐星星后，这一页才会打开。里面有一封没写完的短信、一张最想给你的照片，还有一个关于未来的约定。</p>
+            <p class="hidden-ending__progress">已收集 <strong id="endingProgress">0</strong> / 5 颗星星</p>
+            <a class="text-link" href="#starBook">打开星星收集册 <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hidden-ending__content" id="hiddenEndingContent" hidden></div>
+        </section>
+
+        <p class="finale__signoff">Made with paper, photos &amp; a little stardust.<br><span>Birthday Memory · Vol. 02</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <p class="site-footer__mark">BM · 02</p>
+        <p>一份慢慢做、慢慢看的手账。<br>V1.0 完整保留，V2.0 独立存在。</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="章节快速导航">
+        <a href="#chapter-1">01 开场</a>
+        <a href="#chapter-2">02 照片</a>
+        <a href="#chapter-3">03 时间</a>
+        <a href="#chapter-4">04 惊喜</a>
+        <a href="#chapter-5">05 信件</a>
+        <a href="#chapter-6">06 生日</a>
+      </nav>
+      <p class="site-footer__meta">LOCAL BUILD · <span id="footerYear">2026</span><br>请把真实的故事放进来。</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <div class="lightbox__panel" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-describedby="lightboxNote">
+      <button class="lightbox__close" type="button" data-lightbox-close aria-label="关闭照片预览">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+
+      <div class="lightbox__media" id="lightboxMedia">
+        <img id="lightboxImage" alt="">
+        <span class="photo-fallback" id="lightboxFallback" hidden><span>这张照片还在路上</span><small>把照片放进 assets/photos 就会出现了</small></span>
+      </div>
+
+      <div class="lightbox__info">
+        <div class="lightbox__meta">
+          <span id="lightboxDate"></span>
+          <span id="lightboxCount"></span>
+        </div>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxNote"></p>
+
+        <div class="lightbox__secret" id="lightboxSecret" hidden>
+          <span class="lightbox__secret-label">你发现了一条隐藏留言</span>
+          <p id="lightboxSecretText"></p>
+        </div>
+
+        <p class="lightbox__hint" id="lightboxHint"></p>
+
+        <div class="lightbox__nav">
+          <button class="icon-btn" id="lightboxPrev" type="button" aria-label="上一张照片">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg>
+          </button>
+          <span>照片集 · 左右翻阅</span>
+          <button class="icon-btn" id="lightboxNext" type="button" aria-label="下一张照片">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"></path></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <p class="sr-only" id="srAnnouncements" aria-live="polite"></p>
+  <canvas class="confetti-canvas" id="confettiCanvas" aria-hidden="true"></canvas>
+  <audio id="bgMusic" loop preload="none" playsinline></audio>
+
+  <noscript>
+    <div class="noscript-note">这个生日手账需要开启 JavaScript 才能拆礼物、收集星星和读信。</div>
+  </noscript>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
