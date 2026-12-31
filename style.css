@@ -1434,8 +1434,7 @@ body.reveal-ready .reveal.is-visible {
 .photo-card__media.is-missing .photo-fallback,
 .timeline__photo.is-missing .photo-fallback,
 .final-photo__media.is-missing .photo-fallback,
-.lightbox__media.is-missing .photo-fallback,
-.photo-fallback:not([hidden]) {
+.lightbox__media.is-missing .photo-fallback {
   opacity: 1;
 }
 
@@ -3887,12 +3886,31 @@ body.reveal-ready .reveal.is-visible {
   transform: rotate(-2deg);
 }
 
+
 .ending-photo__media {
   position: relative;
   display: block;
   overflow: hidden;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1 / 1;
+  background: var(--oat);
+}
+
+.ending-photo__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+
+.ending-photo__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
   background: var(--oat);
 }
 

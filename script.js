@@ -752,7 +752,7 @@ function renderTimeline() {
         <div class="timeline__marker" aria-hidden="true">${pad2(index + 1)}</div>
         <div class="timeline__card">
           <button class="timeline__photo" type="button" data-open-photo-id="${escapeHTML(photo.id)}" aria-label="放大查看时间轴照片：${escapeHTML(photo.title)}">
-            <img src="${escapeHTML(photo.src)}" alt="${escapeHTML(photo.alt)}" loading="lazy" decoding="async" width="900" height="1200">
+            <img src="${escapeHTML(photo.src)}" alt="${escapeHTML(photo.alt)}" loading="lazy" decoding="async" width="1516" height="1526">
             <span class="photo-fallback" aria-hidden="true"><span>照片还在路上</span><small>TIME ${pad2(index + 1)}</small></span>
           </button>
           <div class="timeline__content">
