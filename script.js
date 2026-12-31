@@ -13,14 +13,14 @@
 
 /** 站点基础信息 */
 const SITE = {
-  friendName: '我最重要的朋友',
-  birthdayDate: '20XX.XX.XX',
+  friendName: '土方大猪妞',
+  birthdayDate: '2027.01.01',
   musicSrc: 'assets/music/gentle-music.mp3',
   storagePrefix: 'birthdayMemoryV2',
   shareTitle: 'Birthday Memory · 把今天写成我们的一页',
   shareText: '一份藏在纸张、照片和五颗星星里的生日回忆手账，慢慢看。',
   finalBlessing: {
-    title: '生日快乐，我最重要的朋友。',
+    title: '生日快乐，我最重要的好闺蜜。',
     text: '愿这一年，快乐不用等，好事会发生。要是偶尔不开心，也可以随时来找我——毕竟，入场券永久有效。'
   }
 };
@@ -37,29 +37,29 @@ const photoData = [
   {
     id: 'photo-01',
     src: 'assets/photos/photo-01.jpg',
-    date: '20XX.XX.XX',
-    title: '光落在你肩上的那天',
-    note: '示例留言：把这张照片拍摄的那一天，写成一小段只属于你们的记忆。',
-    alt: '示例照片 01：光落在你肩上的那天',
+    date: '2024.06',
+    title: '我们超绝十人密室逃脱日',
+    note: '这是我们第一次玩密室逃脱，那一天很开心，这么多好朋友在一起哈哈哈，这好像也是我们第一次双人单独合照',
+    alt: '01：第一张合照',
     layout: 'feature',
     tilt: -0.6
   },
   {
     id: 'photo-02',
     src: 'assets/photos/photo-02.jpg',
-    date: '20XX.XX.XX',
-    title: '镜头外的后半句话',
-    note: '示例留言：照片只拍到了一半，剩下的一半写在这里。',
-    alt: '示例照片 02：镜头外的后半句话',
+    date: '2024.07',
+    title: '超绝电影计划',
+    note: '那是我们的第一个电影计划，之后还有很多很多次，当时我路过发现了在名创优品偷偷照镜子的你，那个热烈的夏天就这样开始了。',
+    alt: '02：爱照镜子的土方',
     layout: 'feature',
     tilt: 0.7
   },
   {
     id: 'photo-03',
     src: 'assets/photos/photo-03.jpg',
-    date: '20XX.XX.XX',
-    title: '一张舍不得删的随手拍',
-    note: '示例留言：不一定拍得最好，但一直没舍得删。',
+    date: '2024.06',
+    title: '好青春的大合照',
+    note: '那是我们一起去看高三喊楼后留下的大合照，当时突然宣布第二天放假大家都高兴坏了，模糊的像素记录着再也回不去的美好时光。',
     alt: '示例照片 03：一张舍不得删的随手拍',
     layout: 'feature',
     tilt: -0.3
@@ -67,9 +67,9 @@ const photoData = [
   {
     id: 'photo-04',
     src: 'assets/photos/photo-04.jpg',
-    date: '20XX.XX.XX',
-    title: '风把头发吹乱了',
-    note: '示例留言：那天风很大，笑声也很大。',
+    date: '2024.03',
+    title: '土方loopy',
+    note: '谁说那年生竞我没有你的照片，这不还有你偷偷在我手机留下的自拍吗，那时候我记得你和三毛之间还留着青涩和甜蜜哈哈哈，我喜欢那天的午餐面包',
     alt: '示例照片 04：风把头发吹乱了',
     layout: 'square',
     tilt: 1.1
@@ -77,9 +77,9 @@ const photoData = [
   {
     id: 'photo-05',
     src: 'assets/photos/photo-05.jpg',
-    date: '20XX.XX.XX',
-    title: '我们走过的普通街角',
-    note: '示例留言：后来才发现，普通的地方也能存住很多画面。',
+    date: '2024.2025.2026',
+    title: 'P大生日全勤奖！',
+    note: '天呐，土方你真的是我高中三年全部生日唯一一个都全勤的人！哈哈哈年年都有你，感谢你陪我走过那么热烈的三年。',
     alt: '示例照片 05：我们走过的普通街角',
     layout: 'tall',
     tilt: -0.9
@@ -87,9 +87,9 @@ const photoData = [
   {
     id: 'photo-06',
     src: 'assets/photos/photo-06.jpg',
-    date: '20XX.XX.XX',
-    title: '坐下来，聊了很久',
-    note: '示例留言：聊了什么已经不重要，记得那天的椅子很硬。',
+    date: '2024.01',
+    title: '第一次跨年',
+    note: '这是我们的第一次跨年耶，现在回头看我制作的这个跨年回忆小漫画哈哈哈，你们真的都是我很重要的人。',
     alt: '示例照片 06：坐下来，聊了很久',
     layout: 'landscape',
     tilt: 0.5
@@ -97,21 +97,21 @@ const photoData = [
   {
     id: 'photo-07',
     src: 'assets/photos/photo-07.jpg',
-    date: '20XX.XX.XX',
-    title: '那张看了很多遍的照片',
-    note: '示例留言：这张照片连续点三次，会有一条只给你看的留言。',
+    date: '2024.09',
+    title: '运动会',
+    note: '哦买噶这是一张运动会小全家福~当时的H笑的好阳光呀，我很怀念那段日子，四人组变了又变，你我一直在。',
     alt: '示例照片 07：那张看了很多遍的照片',
     layout: 'portrait',
     tilt: -1.4,
     secret: true,
-    secretMessage: '隐藏留言示例：其实这张照片我看了很多遍。不是因为拍得多好，是因为照片里有你。以后也要继续拍下去。'
+    secretMessage: '哈哈哈居然被你发现了隐藏留言，这张照片我看了很多遍，很阳光，我们还拍了H的一人一步复原魔方，很棒的运动会'
   },
   {
     id: 'photo-08',
     src: 'assets/photos/photo-08.jpg',
-    date: '20XX.XX.XX',
-    title: '恰好一起笑出声',
-    note: '示例留言：笑点很低，但刚好是同一个。',
+    date: '2024.10',
+    title: '被黄颖抓去自行车队',
+    note: '我们和文件偷偷去看社团汇演，结果阴差阳错的加入了自行车队哈哈哈哈，对了土方，那段日子我遭遇了人生第一次的打入楼事件，谢谢你一直陪着我，陪着我走出那段阴霾。',
     alt: '示例照片 08：恰好一起笑出声',
     layout: 'square',
     tilt: 0.8
@@ -119,9 +119,9 @@ const photoData = [
   {
     id: 'photo-09',
     src: 'assets/photos/photo-09.jpg',
-    date: '20XX.XX.XX',
-    title: '天色暗下来之前',
-    note: '示例留言：在光线刚刚好的时候，留下了一张。',
+    date: '2024.11',
+    title: '看着情人肩靠肩',
+    note: '遇见缘酸辣粉计划！当时我觉得这个照片和那个bgm超级契合！我喜欢一起出去吃计划！！！好怀念呀',
     alt: '示例照片 09：天色暗下来之前',
     layout: 'landscape',
     tilt: -0.4
@@ -129,9 +129,9 @@ const photoData = [
   {
     id: 'photo-10',
     src: 'assets/photos/photo-10.jpg',
-    date: '20XX.XX.XX',
-    title: '路边买到的小东西',
-    note: '示例留言：便宜、没用，但一直留着。',
+    date: '2026.06',
+    title: '谁在我手机留下自拍',
+    note: '厦门计划！真是很开心的出发，该说不说土方你留下的这张自拍很美！得到了帅哥认可~好想再跟大家一起出去玩呀',
     alt: '示例照片 10：路边买到的小东西',
     layout: 'portrait',
     tilt: 1.2
@@ -139,9 +139,9 @@ const photoData = [
   {
     id: 'photo-11',
     src: 'assets/photos/photo-11.jpg',
-    date: '20XX.XX.XX',
-    title: '你认真做事的侧脸',
-    note: '示例留言：偷拍之前有经过同意，但表情没经过排练。',
+    date: '2024.11.17',
+    title: '校庆！',
+    note: '我超级喜欢这张合照，我终于体验当小白脸了哈哈哈！校庆的整个筹备彩排演出的经历都好难忘呀，真是充满了很多很多的感动，一起被被黄颖骂，一起戴隐形眼镜，一起上课出来彩排，蒋垚方出来一下',
     alt: '示例照片 11：你认真做事的侧脸',
     layout: 'square',
     tilt: -0.7
@@ -149,9 +149,9 @@ const photoData = [
   {
     id: 'photo-12',
     src: 'assets/photos/photo-12.jpg',
-    date: '20XX.XX.XX',
-    title: '一场没有目的的散步',
-    note: '示例留言：没有目的地，反而走了很远。',
+    date: '2024.12',
+    title: '土毛尿尿计划',
+    note: '这是小尿酸加入的第一次四人组计划！跳广场舞，挑丽丽春小珠子哈哈哈，还有很多很多计划！',
     alt: '示例照片 12：一场没有目的的散步',
     layout: 'landscape',
     tilt: 0.3
@@ -159,9 +159,9 @@ const photoData = [
   {
     id: 'photo-13',
     src: 'assets/photos/photo-13.jpg',
-    date: '20XX.XX.XX',
-    title: '被光照亮的半张桌子',
-    note: '示例留言：照片墙的胶带下面，好像藏着一点微光。',
+    date: '2024.12',
+    title: '土方掉头记',
+    note: '哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈这是厦大研学计划，刚好是两年前的今天，笑死了土方你的脖子柔韧性很好',
     alt: '示例照片 13：被光照亮的半张桌子',
     layout: 'portrait',
     tilt: -1.1,
@@ -170,9 +170,9 @@ const photoData = [
   {
     id: 'photo-14',
     src: 'assets/photos/photo-14.jpg',
-    date: '20XX.XX.XX',
-    title: '一起等过的那班车',
-    note: '示例留言：车来得很慢，但那天不着急。',
+    date: '2025.01',
+    title: '哪来的三只小野猫',
+    note: '听好多遍小情歌都没得我们甜~这是当时红衣女子计划的BGM，我们又走过了一年',
     alt: '示例照片 14：一起等过的那班车',
     layout: 'square',
     tilt: 0.9
@@ -180,9 +180,9 @@ const photoData = [
   {
     id: 'photo-15',
     src: 'assets/photos/photo-15.jpg',
-    date: '20XX.XX.XX',
-    title: '记不清聊了什么的一天',
-    note: '示例留言：内容忘了，开心的感觉还在。',
+    date: '2025除夕夜',
+    title: '过年王者计划！',
+    note: '超级超级怀念啊啊啊，这真的是超级有年味的一年，和好朋友们打王者过年耶耶耶，今年也要这样！我已经开始期待了土方，小鸡，小凯，章相邻，还有帅哥颜霖，真的是超级超级好的五排呀',
     alt: '示例照片 15：记不清聊了什么的一天',
     layout: 'landscape',
     tilt: -0.6
@@ -190,9 +190,9 @@ const photoData = [
   {
     id: 'photo-16',
     src: 'assets/photos/photo-16.jpg',
-    date: '20XX.XX.XX',
-    title: '镜头里的小小恶作剧',
-    note: '示例留言：这张是趁你不注意的时候拍的。',
+    date: '2025.02',
+    title: '迟到四十分的哪吒计划',
+    note: '哦吼吼当时真的从床上惊醒居然迟到了四十分钟，不过那天真的是超级开心，是一个我们的一玩一整天是否记得，我们俩和小鸟算，那天晚上还去吃了豪客来，累了就在蜜雪冰城玩手机，我们真是契合的随性灵魂啊',
     alt: '示例照片 16：镜头里的小小恶作剧',
     layout: 'portrait',
     tilt: 1.3
@@ -200,9 +200,9 @@ const photoData = [
   {
     id: 'photo-17',
     src: 'assets/photos/photo-17.jpg',
-    date: '20XX.XX.XX',
-    title: '下雨天也不算什么',
-    note: '示例留言：鞋子湿了，但那天还是很好笑。',
+    date: '2025.05',
+    title: '第1234张拍立得',
+    note: '土方我跟你说，这是我的第一张拍立得，真的很喜欢！首先呢是因为我的哪一张是一个最好，其次是因为照片里的人是我们',
     alt: '示例照片 17：下雨天也不算什么',
     layout: 'square',
     tilt: -1.0
@@ -210,9 +210,9 @@ const photoData = [
   {
     id: 'photo-18',
     src: 'assets/photos/photo-18.jpg',
-    date: '20XX.XX.XX',
-    title: '背影也要并排走',
-    note: '示例留言：没有正脸，但一看就知道是谁。',
+    date: '2025.02',
+    title: '文艺土方',
+    note: '我噻我在相册翻到这张照片都惊呆了，真的很文艺很美！这个是哪吒计划那天，咱们三个去天台上拍的，摄影师简直是一个天才！！是谁呢哦吼吼',
     alt: '示例照片 18：背影也要并排走',
     layout: 'landscape',
     tilt: 0.4
@@ -220,9 +220,9 @@ const photoData = [
   {
     id: 'photo-19',
     src: 'assets/photos/photo-19.jpg',
-    date: '20XX.XX.XX',
-    title: '想留到很久以后',
-    note: '示例留言：这张要放进隐藏结局，给集齐星星的人看。',
+    date: '2025.03',
+    title: '野餐！',
+    note: '天哪我们的计划真的是很丰富，不只有电影逛街，还有这么这么酷的超绝计划，那天的野餐很开心！我又开始怀念安溪的北京烤鸭了。这张照片的土方也是完全清新文艺片女主来的',
     alt: '示例照片 19：想留到很久以后',
     layout: 'portrait',
     tilt: -0.8
@@ -230,58 +230,128 @@ const photoData = [
   {
     id: 'photo-20',
     src: 'assets/photos/photo-20.jpg',
-    date: '20XX.XX.XX',
-    title: '今天，和以后的每一天',
-    note: '示例留言：终章特别照片，换成你最喜欢的一张合照。',
+    date: '2025.09',
+    title: '属于青春的大合照',
+    note: '这是去年运动会上的超绝拍立得，上面都是出现在我高中三年热烈的生命中很重要很重要的人，我无比怀念那段时光，无比怀念照片中的人。土方我想你了',
     alt: '示例照片 20：今天，和以后的每一天',
     layout: 'square',
     tilt: 0.6
-  }
+  },
+  {
+    id: 'photo-21',
+    src: 'assets/photos/photo-21.jpg',
+    date: '2024.12',
+    title: '这才是最早的合照',
+    note: '这是我们四人组第一次合照，当时我们都好青涩呀，高中才刚刚开始',
+    alt: '示例照片 21：今天，和以后的每一天',
+    layout: 'square',
+    tilt: 0.6
+  },
+  {
+    id: 'photo-22',
+    src: 'assets/photos/photo-22.jpg',
+    date: '2025.07',
+    title: '罗小黑计划',
+    note: '为什么选这张呢，因为这好像是我们超级多计划中很平常的一次，没有那么多波折的情节和过多的纪念，却仍是有很多笑声和很多幸福的瞬间，故事的主人公仍是我们',
+    alt: '示例照片 22：今天，和以后的每一天',
+    layout: 'square',
+    tilt: 0.6
+  },
+  {
+    id: 'photo-23',
+    src: 'assets/photos/photo-23.jpg',
+    date: '2025.02',
+    title: '超绝豪客来计划',
+    note: '有没有人觉得那天去吃豪客来拍的照片都很文艺呀，我很怀念那些那些平常又幸福的瞬间，我们一起度过',
+    alt: '示例照片 23：今天，和以后的每一天',
+    layout: 'square',
+    tilt: 0.6
+  },
+  {
+    id: 'photo-24',
+    src: 'assets/photos/photo-24.jpg',
+    date: '2025.10',
+    title: '成人礼',
+    note: '高三成人礼那天的土方换上了漂亮的马面裙礼服，当时我都有点不认识了，真的很美，也有些恍惚，孩童一样青涩懵懂的我们居然真的要长大了，时光流水换人颜，一年又一年',
+    alt: '示例照片 24：今天，和以后的每一天',
+    layout: 'square',
+    tilt: 0.6
+  },
+  {
+    id: 'photo-25',
+    src: 'assets/photos/photo-25.jpg',
+    date: '2026.01.01',
+    title: '去年今日的超绝小狗生日礼',
+    note: '哦买噶再看一次还是被我当时的手工能力惊艳，真的是一个心灵手巧的颜霖哦吼吼，土方每年的生日礼物你的都是我做的最用心的！',
+    alt: '示例照片 25：今天，和以后的每一天',
+    layout: 'square',
+    tilt: 0.6
+  },
+  {
+    id: 'photo-26',
+    src: 'assets/photos/photo-26.jpg',
+    date: '2027.01.01',
+    title: '时间走到今天……',
+    note: '超绝土方2027秋冬高定礼物！！怎么样，打开的时候是不是很惊喜呀，我真的很用心准备了很久！我也因此学会了很多新技能，网页开发，后端调试，还有调教臭AI哈哈哈。土方！生日快乐啊！',
+    alt: '示例照片 26：今天，和以后的每一天',
+    layout: 'square',
+    tilt: 0.6
+  },
+  {
+    id: 'photo-27',
+    src: 'assets/photos/photo-27.jpg',
+    date: '2027.01.01',
+    title: '生日快乐',
+    note: '生日快乐！土方大猪妞！愿你的每一天都充满快乐和惊喜！！！',
+    alt: '示例照片 27：今天，和以后的每一天',
+    layout: 'square',
+    tilt: 0.6
+  },
 ];
 
 /** 时间轴：至少 6 个节点，photoId 对应上面的照片。 */
 const memories = [
   {
-    date: '20XX.XX.XX',
-    tag: '第一次见面',
-    title: '故事从这一天开始',
-    text: '【占位回忆 01】把你们认识的那一天写在这里：天气、地点、第一句话，或者当时完全没想到后来会这么熟。',
-    photoId: 'photo-04'
+    date: '2024.12',
+    tag: '第一张合照',
+    title: '故事的开始',
+    text: '这是我们四人组第一次合照，当时我们都好青涩呀，高中才刚刚开始',
+    photoId: 'photo-21'
   },
   {
-    date: '20XX.XX.XX',
-    tag: '一起出门',
-    title: '计划之外的那一站',
-    text: '【占位回忆 02】写一次临时改变计划的出门。也许走错了路，却意外遇到了好看的风景。',
-    photoId: 'photo-06'
+    date: '2025.07',
+    tag: '一起看电影',
+    title: '我们的很多很多计划',
+    text: '为什么选这张呢，因为这好像是我们超级多计划中很平常的一次，没有那么多波折的情节和过多的纪念，却仍是有很多笑声和很多幸福的瞬间，故事的主人公仍是我们',
+    photoId: 'photo-22'
   },
   {
-    date: '20XX.XX.XX',
+    date: '2025.02',
     tag: '难忘瞬间',
-    title: '笑到停不下来的那一刻',
-    text: '【占位回忆 03】写下那个只有你们懂的笑点，以及当时为什么笑得那么大声。',
-    photoId: 'photo-08'
+    title: '超绝豪客来计划',
+    text: '有没有人觉得那天去吃豪客来拍的照片都很文艺呀，我很怀念那些那些平常又幸福的瞬间，我们一起度过',
+    photoId: 'photo-23'
   },
   {
-    date: '20XX.XX.XX',
-    tag: '普通日常',
-    title: '没什么特别，但很好',
-    text: '【占位回忆 04】记录一个最普通的日常：一起吃饭、散步、等车，或者各做各的事情。',
-    photoId: 'photo-11'
+    date: '2025.12',
+    tag: '成人礼',
+    title: '一拜天地',
+    text: '高三成人礼那天的土方换上了漂亮的马面裙礼服，当时我都有点不认识了，真的很美，也有些恍惚，孩童一样青涩懵懂的我们居然真的要长大了，时光流水换人颜，一年又一年',
+    photoId: 'photo-24'
   },
   {
-    date: '20XX.XX.XX',
-    tag: '又一张照片',
+    date: '2026.01.01',
+    tag: '去年今日',
     title: '原来已经一起走了这么久',
-    text: '【占位回忆 05】写下一张合照背后的故事。那天穿什么、在哪里、是谁先举起手机。',
-    photoId: 'photo-14'
+    text: '哦买噶再看一次还是被我当时的手工能力惊艳，真的是一个心灵手巧的颜霖哦吼吼，土方每年的生日礼物你的都是我做的最用心的！',
+    photoId: 'photo-25'
   },
   {
     date: '今天',
     tag: '现在',
     title: '时间走到这里',
-    text: '【占位回忆 06】把想对现在的她说的话放在这里。故事没有结束，这一页只是暂时写到今天。',
-    photoId: 'photo-19'
+    text: '超绝土方2027秋冬高定礼物！！怎么样，打开的时候是不是很惊喜呀，我真的很用心准备了很久！我也因此学会了很多新技能，网页开发，后端调试，还有调教臭AI哈哈哈。土方！生日快乐啊！',
+    photoId: 'photo-26'
   }
 ];
 
@@ -414,8 +484,8 @@ const hiddenEnding = {
     '有些话不一定非要当面说。但被你认真读完这件事，本身就已经很好了。',
     '所以，最后一页也请收下：愿你一直被温柔对待，也一直有可以随时打扰的人。'
   ],
-  photoId: 'photo-19',
-  photoNote: '示例留言：这张照片留给集齐五颗星星的你。把最喜欢的一张合照放在这里。',
+  photoId: 'photo-27',
+  photoNote: '生日快乐土方！',
   promiseTitle: '未来约定 · 永远保留一个位置',
   promiseText: '不管以后多忙、多远，记得给彼此留一个可以随时坐下来的位置。这个约定不需要盖章，也不会过期。'
 };
